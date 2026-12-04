@@ -99,7 +99,7 @@ from aiogram.types import (
 # 1. КОНФИГУРАЦИЯ, МУЛЬТИ-БОТ КОНТЕКСТ (/linkbot С НУЛЯ), ТРЕЙТЫ, КЛАНЫ И БАЛАНС
 # ==============================================================================
 
-DEFAULT_BOT_TOKEN = "9149772940:AAGjZRlItcwcmWKOA9mUd_BDoj_IEkNfyzE"
+DEFAULT_BOT_TOKEN = "8994700506:AAEdr3mrvaoJycmA49A75e_zHFKEPCPv_nM"
 DEFAULT_OWNER_ID = 5341904332
 
 _env_token = (os.getenv("BOT_TOKEN") or "").strip().strip('"').strip("'")
